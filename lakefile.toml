@@ -1,0 +1,10 @@
+name = "graphicPoA"
+defaultTargets = ["GraphicPoA"]
+
+[[require]]
+name = "LoopGT"
+git = "https://github.com/vectorsss/LoopGT.git"
+rev = "ddff0027f39a52855e337d24bdabab2ecf7109d5"
+
+[[lean_lib]]
+name = "GraphicPoA"
